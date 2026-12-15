@@ -1,0 +1,1332 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>1С:Сверка 2.0</v8:content>
+		</v8:item>
+	</Title>
+	<WindowOpeningMode>DontBlock</WindowOpeningMode>
+	<AutoTitle>false</AutoTitle>
+	<Group>Vertical</Group>
+	<CommandBarLocation>None</CommandBarLocation>
+	<ShowCommandBar>false</ShowCommandBar>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ИнформацияОСервисе" id="33">
+			<Height>3</Height>
+			<VerticalStretch>false</VerticalStretch>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>NormalSeparation</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ИнформацияОСервисеРасширеннаяПодсказка" id="34"/>
+			<ChildItems>
+				<LabelDecoration name="ДекорацияКраткаяИнформацияОСервис" id="142">
+					<Width>70</Width>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<Font ref="style:СервисСверкиРасчетовШрифтВторогоУровня85" kind="StyleItem"/>
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сервис автоматически сверяет ваши документы с документами контрагентов и помогает находить расхождения &lt;link open:Description&gt;Подробнее о сервисе&lt;/&gt;</v8:content>
+						</v8:item>
+					</Title>
+					<GroupVerticalAlign>Center</GroupVerticalAlign>
+					<ContextMenu name="ДекорацияКраткаяИнформацияОСервисКонтекстноеМеню" id="143"/>
+					<ExtendedTooltip name="ДекорацияКраткаяИнформацияОСервисРасширеннаяПодсказка" id="144"/>
+					<Events>
+						<Event name="URLProcessing">ДекорацияКраткаяИнформацияОСервисОбработкаНавигационнойСсылки</Event>
+					</Events>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="БаннерВключенияСверки" id="265">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Баннер включения сверки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Баннер включения сверки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Width>71</Width>
+			<HorizontalStretch>false</HorizontalStretch>
+			<GroupVerticalAlign>Center</GroupVerticalAlign>
+			<Group>AlwaysHorizontal</Group>
+			<Representation>NormalSeparation</Representation>
+			<ShowTitle>false</ShowTitle>
+			<BackColor>style:СервисСверкиРасчетовФонБаннера</BackColor>
+			<ExtendedTooltip name="БаннерВключенияСверкиРасширеннаяПодсказка" id="266"/>
+			<ChildItems>
+				<UsualGroup name="БаннерРелевантныеКонтрагенты" id="267">
+					<Group>Vertical</Group>
+					<VerticalSpacing>OneAndHalf</VerticalSpacing>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="БаннерРелевантныеКонтрагентыРасширеннаяПодсказка" id="268"/>
+					<ChildItems>
+						<UsualGroup name="СводнаяИнформация" id="269">
+							<Visible>false</Visible>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="СводнаяИнформацияРасширеннаяПодсказка" id="270"/>
+							<ChildItems>
+								<UsualGroup name="СводнаяИнформацияОписание" id="511">
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Сводная информация описание</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<VerticalSpacing>Half</VerticalSpacing>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="СводнаяИнформацияОписаниеРасширеннаяПодсказка" id="512"/>
+									<ChildItems>
+										<LabelDecoration name="СводнаяИнформацияЗаголовок" id="271">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>60</MaxWidth>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Font ref="style:СервисСверкиРасчетовШрифтВторогоУровня85" kind="StyleItem"/>
+											<Title formatted="true">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>&lt;b&gt;Включите сверку заранее&lt;/&gt;</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="СводнаяИнформацияЗаголовокКонтекстноеМеню" id="272"/>
+											<ExtendedTooltip name="СводнаяИнформацияЗаголовокРасширеннаяПодсказка" id="273"/>
+										</LabelDecoration>
+										<LabelDecoration name="СводнаяИнформация2" id="481">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>60</MaxWidth>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Font ref="style:СервисСверкиРасчетовШрифтВторогоУровня85" kind="StyleItem"/>
+											<Title formatted="true">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Как только ваши контрагенты подключатся к сервису,</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="СводнаяИнформация2КонтекстноеМеню" id="482"/>
+											<ExtendedTooltip name="СводнаяИнформация2РасширеннаяПодсказка" id="483"/>
+										</LabelDecoration>
+										<LabelDecoration name="СводнаяИнформация3" id="484">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>60</MaxWidth>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Font ref="style:СервисСверкиРасчетовШрифтВторогоУровня85" kind="StyleItem"/>
+											<Title formatted="true">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>результаты появятся без дополнительных действий</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="СводнаяИнформация3КонтекстноеМеню" id="485"/>
+											<ExtendedTooltip name="СводнаяИнформация3РасширеннаяПодсказка" id="486"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Польза1" id="487">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Контрагент1</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Контрагент1</v8:content>
+										</v8:item>
+									</ToolTip>
+									<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+									<Group>HorizontalIfPossible</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Польза1РасширеннаяПодсказка" id="488"/>
+									<ChildItems>
+										<PictureDecoration name="ДекорацияПольза1" id="489">
+											<GroupVerticalAlign>Center</GroupVerticalAlign>
+											<Picture>
+												<xr:Ref>StdPicture.AppearanceCircleGreen</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ContextMenu name="ДекорацияПольза1КонтекстноеМеню" id="490"/>
+											<ExtendedTooltip name="ДекорацияПольза1РасширеннаяПодсказка" id="491"/>
+										</PictureDecoration>
+										<LabelDecoration name="НадписьПольза1" id="492">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<Font ref="style:СервисСверкиРасчетовШрифтВторогоУровня85" kind="StyleItem"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Расхождения можно увидеть до отчетности</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="НадписьПольза1КонтекстноеМеню" id="493"/>
+											<ExtendedTooltip name="НадписьПольза1РасширеннаяПодсказка" id="494"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Польза2" id="495">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Контрагент1</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Контрагент1</v8:content>
+										</v8:item>
+									</ToolTip>
+									<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+									<Group>HorizontalIfPossible</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Польза2РасширеннаяПодсказка" id="496"/>
+									<ChildItems>
+										<PictureDecoration name="ДекорацияПольза2" id="497">
+											<GroupVerticalAlign>Center</GroupVerticalAlign>
+											<Picture>
+												<xr:Ref>StdPicture.AppearanceCircleGreen</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ContextMenu name="ДекорацияПольза2КонтекстноеМеню" id="498"/>
+											<ExtendedTooltip name="ДекорацияПольза2РасширеннаяПодсказка" id="499"/>
+										</PictureDecoration>
+										<LabelDecoration name="НадписьПольза2" id="500">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<Font ref="style:СервисСверкиРасчетовШрифтВторогоУровня85" kind="StyleItem"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Меньше ручной переписки с контрагентами</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="НадписьПольза2КонтекстноеМеню" id="501"/>
+											<ExtendedTooltip name="НадписьПольза2РасширеннаяПодсказка" id="502"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Польза3" id="503">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Контрагент1</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Контрагент1</v8:content>
+										</v8:item>
+									</ToolTip>
+									<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+									<Group>HorizontalIfPossible</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Польза3РасширеннаяПодсказка" id="504"/>
+									<ChildItems>
+										<PictureDecoration name="ДекорацияПольза3" id="505">
+											<GroupVerticalAlign>Center</GroupVerticalAlign>
+											<Picture>
+												<xr:Ref>StdPicture.AppearanceCircleGreen</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ContextMenu name="ДекорацияПольза3КонтекстноеМеню" id="506"/>
+											<ExtendedTooltip name="ДекорацияПольза3РасширеннаяПодсказка" id="507"/>
+										</PictureDecoration>
+										<LabelDecoration name="НадписьПольза3" id="508">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<Font ref="style:СервисСверкиРасчетовШрифтВторогоУровня85" kind="StyleItem"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Уведомления помогут не пропустить расхождения</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="НадписьПольза3КонтекстноеМеню" id="509"/>
+											<ExtendedTooltip name="НадписьПольза3РасширеннаяПодсказка" id="510"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ДетальнаяИнформация" id="274">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Детальная информация</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Детальная информация</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ДетальнаяИнформацияРасширеннаяПодсказка" id="275"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаКонтрагентыДокументыСумма" id="430">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа контрагенты документы сумма</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа контрагенты документы сумма</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<VerticalSpacing>Half</VerticalSpacing>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаКонтрагентыДокументыСуммаРасширеннаяПодсказка" id="431"/>
+									<ChildItems>
+										<LabelDecoration name="НадписьКонтрагенты" id="329">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<Font ref="style:СервисСверкиРасчетовШрифтВторогоУровня85" kind="StyleItem"/>
+											<Title formatted="true">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Уже &lt;b&gt;N&lt;/&gt; &lt;b&gt;ваших контрагентов&lt;/&gt; подключено к сервису</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="НадписьКонтрагентыКонтекстноеМеню" id="330"/>
+											<ExtendedTooltip name="НадписьКонтрагентыРасширеннаяПодсказка" id="331"/>
+										</LabelDecoration>
+										<LabelDecoration name="НадписьДокументы" id="424">
+											<Font ref="style:СервисСверкиРасчетовШрифтВторогоУровня85" kind="StyleItem"/>
+											<Title formatted="true">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Можно сверить &lt;b&gt;N&lt;/&gt; документов за &lt;b&gt;NNNN&lt;/&gt; год</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="НадписьДокументыКонтекстноеМеню" id="425"/>
+											<ExtendedTooltip name="НадписьДокументыРасширеннаяПодсказка" id="426"/>
+										</LabelDecoration>
+										<LabelDecoration name="НадписьСумма" id="427">
+											<Font ref="style:СервисСверкиРасчетовШрифтВторогоУровня85" kind="StyleItem"/>
+											<Title formatted="true">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>на сумму &lt;b&gt;N&lt;/&gt; руб.</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="НадписьСуммаКонтекстноеМеню" id="428"/>
+											<ExtendedTooltip name="НадписьСуммаРасширеннаяПодсказка" id="429"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Контрагент1" id="332">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Контрагент1</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Контрагент1</v8:content>
+										</v8:item>
+									</ToolTip>
+									<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+									<Group>HorizontalIfPossible</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Контрагент1РасширеннаяПодсказка" id="333"/>
+									<ChildItems>
+										<PictureDecoration name="ДекорацияКонтрагент1" id="334">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Декорация контрагент1</v8:content>
+												</v8:item>
+											</Title>
+											<GroupVerticalAlign>Center</GroupVerticalAlign>
+											<Picture>
+												<xr:Ref>StdPicture.AppearanceCircleGreen</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ContextMenu name="ДекорацияКонтрагент1КонтекстноеМеню" id="335"/>
+											<ExtendedTooltip name="ДекорацияКонтрагент1РасширеннаяПодсказка" id="336"/>
+										</PictureDecoration>
+										<LabelDecoration name="НадписьКонтрагент1" id="337">
+											<Width>42</Width>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<Height>1</Height>
+											<HorizontalStretch>false</HorizontalStretch>
+											<Font ref="style:СервисСверкиРасчетовШрифтВторогоУровня85" kind="StyleItem"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>КОНТРАГЕНТ_1 ООО — N документов на NNNN руб.</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="НадписьКонтрагент1КонтекстноеМеню" id="338"/>
+											<ExtendedTooltip name="НадписьКонтрагент1РасширеннаяПодсказка" id="339"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Контрагент2" id="340">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Контрагент1</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Контрагент1</v8:content>
+										</v8:item>
+									</ToolTip>
+									<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+									<Group>HorizontalIfPossible</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Контрагент2РасширеннаяПодсказка" id="341"/>
+									<ChildItems>
+										<PictureDecoration name="ДекорацияКонтрагент2" id="342">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Декорация контрагент2</v8:content>
+												</v8:item>
+											</Title>
+											<GroupVerticalAlign>Center</GroupVerticalAlign>
+											<Picture>
+												<xr:Ref>StdPicture.AppearanceCircleGreen</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ContextMenu name="ДекорацияКонтрагент2КонтекстноеМеню" id="343"/>
+											<ExtendedTooltip name="ДекорацияКонтрагент2РасширеннаяПодсказка" id="344"/>
+										</PictureDecoration>
+										<LabelDecoration name="НадписьКонтрагент2" id="345">
+											<Width>42</Width>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<Height>1</Height>
+											<HorizontalStretch>false</HorizontalStretch>
+											<Font ref="style:СервисСверкиРасчетовШрифтВторогоУровня85" kind="StyleItem"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>КОНТРАГЕНТ_2 ООО — N документов на NNNN руб.</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="НадписьКонтрагент2КонтекстноеМеню" id="346"/>
+											<ExtendedTooltip name="НадписьКонтрагент2РасширеннаяПодсказка" id="347"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Контрагент3" id="348">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Контрагент1</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Контрагент1</v8:content>
+										</v8:item>
+									</ToolTip>
+									<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+									<Group>HorizontalIfPossible</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Контрагент3РасширеннаяПодсказка" id="349"/>
+									<ChildItems>
+										<PictureDecoration name="ДекорацияКонтрагент3" id="350">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Декорация контрагент3</v8:content>
+												</v8:item>
+											</Title>
+											<GroupVerticalAlign>Center</GroupVerticalAlign>
+											<Picture>
+												<xr:Ref>StdPicture.AppearanceCircleGreen</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ContextMenu name="ДекорацияКонтрагент3КонтекстноеМеню" id="351"/>
+											<ExtendedTooltip name="ДекорацияКонтрагент3РасширеннаяПодсказка" id="352"/>
+										</PictureDecoration>
+										<LabelDecoration name="НадписьКонтрагент3" id="353">
+											<Width>42</Width>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<Height>1</Height>
+											<HorizontalStretch>false</HorizontalStretch>
+											<Font ref="style:СервисСверкиРасчетовШрифтВторогоУровня85" kind="StyleItem"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>КОНТРАГЕНТ_3 ООО — N документов на NNNN руб.</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="НадписьКонтрагент3КонтекстноеМеню" id="354"/>
+											<ExtendedTooltip name="НадписьКонтрагент3РасширеннаяПодсказка" id="355"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+								<LabelDecoration name="НадписьИЕще" id="356">
+									<Font ref="style:СервисСверкиРасчетовШрифтВторогоУровня85" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>и еще N контрагентов</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="НадписьИЕщеКонтекстноеМеню" id="357"/>
+									<ExtendedTooltip name="НадписьИЕщеРасширеннаяПодсказка" id="358"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаКот" id="318">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа кот</v8:content>
+						</v8:item>
+					</Title>
+					<HorizontalStretch>false</HorizontalStretch>
+					<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+					<GroupVerticalAlign>Center</GroupVerticalAlign>
+					<Group>Vertical</Group>
+					<VerticalSpacing>Half</VerticalSpacing>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаКотРасширеннаяПодсказка" id="319"/>
+					<ChildItems>
+						<PictureDecoration name="ДекорацияПомощник" id="320">
+							<Width>24</Width>
+							<Height>5</Height>
+							<HorizontalStretch>false</HorizontalStretch>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Декорация помощник</v8:content>
+								</v8:item>
+							</Title>
+							<Picture>
+								<xr:Ref>CommonPicture.ПригласительныйБаннерСверка</xr:Ref>
+								<xr:LoadTransparent>false</xr:LoadTransparent>
+							</Picture>
+							<ContextMenu name="ДекорацияПомощникКонтекстноеМеню" id="321"/>
+							<ExtendedTooltip name="ДекорацияПомощникРасширеннаяПодсказка" id="322"/>
+						</PictureDecoration>
+						<UsualGroup name="ГруппаНесколькоОрганизацийКПодключению" id="440">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа несколько организаций к подключению</v8:content>
+								</v8:item>
+							</Title>
+							<Group>AlwaysHorizontal</Group>
+							<HorizontalSpacing>Half</HorizontalSpacing>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаНесколькоОрганизацийКПодключениюРасширеннаяПодсказка" id="441"/>
+							<ChildItems>
+								<LabelDecoration name="ДекорацияНесколькоОрганизаций" id="437">
+									<Font ref="style:СервисСверкиРасчетовШрифтПодзаголовка85" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Будет подключено</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДекорацияНесколькоОрганизацийКонтекстноеМеню" id="438"/>
+									<ExtendedTooltip name="ДекорацияНесколькоОрганизацийРасширеннаяПодсказка" id="439"/>
+								</LabelDecoration>
+								<LabelDecoration name="СсылкаОрганизацииКПодключению" id="442">
+									<Font ref="style:СервисСверкиРасчетовШрифтПодзаголовка85" kind="StyleItem"/>
+									<Shortcut>Ctrl+S</Shortcut>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>N из N</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Выбрать организации, для которых нужно включить сервис</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Hyperlink>true</Hyperlink>
+									<ContextMenu name="СсылкаОрганизацииКПодключениюКонтекстноеМеню" id="443"/>
+									<ExtendedTooltip name="СсылкаОрганизацииКПодключениюРасширеннаяПодсказка" id="444"/>
+									<Events>
+										<Event name="Click">СсылкаОрганизацииКПодключениюНажатие</Event>
+									</Events>
+								</LabelDecoration>
+								<LabelDecoration name="ДекрацияОрганизацийКПодключению" id="459">
+									<Font ref="style:СервисСверкиРасчетовШрифтПодзаголовка85" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>организаций</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДекрацияОрганизацийКПодключениюКонтекстноеМеню" id="460"/>
+									<ExtendedTooltip name="ДекрацияОрганизацийКПодключениюРасширеннаяПодсказка" id="461"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+						<Button name="ВключитьСервис" id="170">
+							<Type>UsualButton</Type>
+							<DefaultButton>true</DefaultButton>
+							<Width>24</Width>
+							<CommandName>Form.Command.ВключитьСервис</CommandName>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Включить сверку</v8:content>
+								</v8:item>
+							</Title>
+							<ButtonImportance>Main</ButtonImportance>
+							<ExtendedTooltip name="ВключитьСервисРасширеннаяПодсказка" id="171"/>
+						</Button>
+						<LabelDecoration name="ДекорацияПользовательскоеСоглашение" id="326">
+							<Font ref="style:СервисСверкиРасчетовШрифтПодзаголовка85" kind="StyleItem"/>
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Включая вы принимаете &lt;link open:userAgreement&gt;условия соглашения&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ДекорацияПользовательскоеСоглашениеКонтекстноеМеню" id="327"/>
+							<ExtendedTooltip name="ДекорацияПользовательскоеСоглашениеРасширеннаяПодсказка" id="328"/>
+							<Events>
+								<Event name="URLProcessing">ДекорацияПользовательскоеСоглашениеОбработкаНавигационнойСсылки</Event>
+							</Events>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаВключениеСервиса" id="359">
+			<Visible>false</Visible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа сервис включен</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа сервис включен</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Width>70</Width>
+			<Height>4</Height>
+			<Group>AlwaysHorizontal</Group>
+			<Representation>NormalSeparation</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаВключениеСервисаРасширеннаяПодсказка" id="360"/>
+			<ChildItems>
+				<PictureDecoration name="ДекорацияДлительнаяОперация" id="363">
+					<Width>6</Width>
+					<Height>2</Height>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Декорация длительная операция</v8:content>
+						</v8:item>
+					</Title>
+					<GroupVerticalAlign>Center</GroupVerticalAlign>
+					<Picture>
+						<xr:Ref>CommonPicture.ДлительнаяОперация32БЭД</xr:Ref>
+						<xr:LoadTransparent>false</xr:LoadTransparent>
+					</Picture>
+					<ContextMenu name="ДекорацияДлительнаяОперацияКонтекстноеМеню" id="364"/>
+					<ExtendedTooltip name="ДекорацияДлительнаяОперацияРасширеннаяПодсказка" id="365"/>
+				</PictureDecoration>
+				<UsualGroup name="ТекущаяОперация" id="366">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текущая операция</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текущая операция</v8:content>
+						</v8:item>
+					</ToolTip>
+					<GroupVerticalAlign>Center</GroupVerticalAlign>
+					<Group>Vertical</Group>
+					<VerticalSpacing>Half</VerticalSpacing>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ТекущаяОперацияРасширеннаяПодсказка" id="367"/>
+					<ChildItems>
+						<LabelDecoration name="НадписьВключениеСервиса" id="368">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<Font ref="style:СервисСверкиРасчетовКрупныйПолужирныйШрифт" kind="StyleItem"/>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Включение сервиса</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="НадписьВключениеСервисаКонтекстноеМеню" id="369"/>
+							<ExtendedTooltip name="НадписьВключениеСервисаРасширеннаяПодсказка" id="370"/>
+						</LabelDecoration>
+						<LabelDecoration name="ТекстОжиданияГотовности" id="371">
+							<Font ref="style:СервисСверкиРасчетовШрифтВторогоУровня85" kind="StyleItem"/>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Подключаем сервис</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ТекстОжиданияГотовностиКонтекстноеМеню" id="372"/>
+							<ExtendedTooltip name="ТекстОжиданияГотовностиРасширеннаяПодсказка" id="373"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаСервисВключен" id="377">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа сервис включен</v8:content>
+				</v8:item>
+			</Title>
+			<Width>70</Width>
+			<HorizontalStretch>false</HorizontalStretch>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаСервисВключенРасширеннаяПодсказка" id="378"/>
+			<ChildItems>
+				<UsualGroup name="БаннерСервисВключен" id="390">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Баннер сервис включен</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Баннер сервис включен</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Width>75</Width>
+					<Height>4</Height>
+					<HorizontalStretch>false</HorizontalStretch>
+					<Group>Vertical</Group>
+					<Representation>NormalSeparation</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="БаннерСервисВключенРасширеннаяПодсказка" id="391"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаСостояниеВключен" id="379">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа состояние включен</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<HorizontalStretch>true</HorizontalStretch>
+							<GroupVerticalAlign>Center</GroupVerticalAlign>
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаСостояниеВключенРасширеннаяПодсказка" id="380">
+								<Title formatted="true"/>
+							</ExtendedTooltip>
+							<ChildItems>
+								<PictureDecoration name="ДекорацияСервисВключен" id="387">
+									<Width>6</Width>
+									<Height>2</Height>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Декорация сервис включен</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTipRepresentation>Button</ToolTipRepresentation>
+									<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+									<GroupVerticalAlign>Center</GroupVerticalAlign>
+									<Picture>
+										<xr:Ref>CommonPicture.СервисСверкиСервисВключен</xr:Ref>
+										<xr:LoadTransparent>false</xr:LoadTransparent>
+									</Picture>
+									<ContextMenu name="ДекорацияСервисВключенКонтекстноеМеню" id="388"/>
+									<ExtendedTooltip name="ДекорацияСервисВключенРасширеннаяПодсказка" id="389"/>
+								</PictureDecoration>
+								<UsualGroup name="ГруппаСервисВключенТекст" id="395">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа сервис включен текст</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа сервис включен текст</v8:content>
+										</v8:item>
+									</ToolTip>
+									<GroupVerticalAlign>Center</GroupVerticalAlign>
+									<Group>Vertical</Group>
+									<VerticalSpacing>Half</VerticalSpacing>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаСервисВключенТекстРасширеннаяПодсказка" id="396"/>
+									<ChildItems>
+										<UsualGroup name="Группа1" id="432">
+											<Group>AlwaysHorizontal</Group>
+											<HorizontalSpacing>Half</HorizontalSpacing>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="433"/>
+											<ChildItems>
+												<LabelDecoration name="НадписьСервисВключен" id="384">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<Font ref="style:СервисСверкиРасчетовКрупныйПолужирныйШрифт" kind="StyleItem"/>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Сервис включен</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<ContextMenu name="НадписьСервисВключенКонтекстноеМеню" id="385"/>
+													<ExtendedTooltip name="НадписьСервисВключенРасширеннаяПодсказка" id="386"/>
+												</LabelDecoration>
+												<LabelDecoration name="ДекорацияПодключенныеОрганизации" id="445">
+													<Font ref="style:СервисСверкиРасчетовКрупныйПолужирныйШрифт" kind="StyleItem"/>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>N из N</v8:content>
+														</v8:item>
+													</Title>
+													<Hyperlink>true</Hyperlink>
+													<ContextMenu name="ДекорацияПодключенныеОрганизацииКонтекстноеМеню" id="446"/>
+													<ExtendedTooltip name="ДекорацияПодключенныеОрганизацииРасширеннаяПодсказка" id="447"/>
+													<Events>
+														<Event name="Click">ДекорацияПодключенныеОрганизацииНажатие</Event>
+													</Events>
+												</LabelDecoration>
+												<LabelDecoration name="ДекорацияОрганизаций" id="448">
+													<Font ref="style:СервисСверкиРасчетовКрупныйПолужирныйШрифт" kind="StyleItem"/>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>организаций</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияОрганизацийКонтекстноеМеню" id="449"/>
+													<ExtendedTooltip name="ДекорацияОрганизацийРасширеннаяПодсказка" id="450"/>
+												</LabelDecoration>
+												<PictureDecoration name="НастройкаСервиса" id="434">
+													<SkipOnInput>true</SkipOnInput>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Настройка сервиса</v8:content>
+														</v8:item>
+													</Title>
+													<GroupVerticalAlign>Center</GroupVerticalAlign>
+													<Hyperlink>true</Hyperlink>
+													<Picture>
+														<xr:Ref>CommonPicture.СервисСверкиПасчетовНастройка</xr:Ref>
+														<xr:LoadTransparent>false</xr:LoadTransparent>
+													</Picture>
+													<ContextMenu name="НастройкаСервисаКонтекстноеМеню" id="435"/>
+													<ExtendedTooltip name="НастройкаСервисаРасширеннаяПодсказка" id="436"/>
+													<Events>
+														<Event name="Click">НастройкаСервисаНажатие</Event>
+													</Events>
+												</PictureDecoration>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаПояснение" id="465">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа пояснение</v8:content>
+												</v8:item>
+											</Title>
+											<Group>AlwaysHorizontal</Group>
+											<HorizontalSpacing>Half</HorizontalSpacing>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаПояснениеРасширеннаяПодсказка" id="466"/>
+											<ChildItems>
+												<PictureDecoration name="ДекорацияТребуетсяЗаявление" id="462">
+													<Visible>false</Visible>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Декорация требуется заявление</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Требуется отправка заявления</v8:content>
+														</v8:item>
+													</ToolTip>
+													<GroupVerticalAlign>Center</GroupVerticalAlign>
+													<Picture>
+														<xr:Ref>CommonPicture.СервисСверкиРасчетовВнимание</xr:Ref>
+														<xr:LoadTransparent>false</xr:LoadTransparent>
+													</Picture>
+													<ContextMenu name="ДекорацияТребуетсяЗаявлениеКонтекстноеМеню" id="463"/>
+													<ExtendedTooltip name="ДекорацияТребуетсяЗаявлениеРасширеннаяПодсказка" id="464"/>
+												</PictureDecoration>
+												<PictureDecoration name="ДекорацияОжидаемЗаявление" id="475">
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Требуется отправка заявления</v8:content>
+														</v8:item>
+													</ToolTip>
+													<GroupVerticalAlign>Center</GroupVerticalAlign>
+													<Picture>
+														<xr:Ref>StdPicture.AppearanceCircleOneFourthFilled</xr:Ref>
+														<xr:LoadTransparent>true</xr:LoadTransparent>
+													</Picture>
+													<ContextMenu name="ДекорацияОжидаемЗаявлениеКонтекстноеМеню" id="476"/>
+													<ExtendedTooltip name="ДекорацияОжидаемЗаявлениеРасширеннаяПодсказка" id="477"/>
+												</PictureDecoration>
+												<LabelDecoration name="ПояснениеВключенногоСервиса" id="397">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<Font ref="style:СервисСверкиРасчетовШрифтВторогоУровня85" kind="StyleItem"/>
+													<Title formatted="true">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Следующие результаты сверки: N, N</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ПояснениеВключенногоСервисаКонтекстноеМеню" id="398"/>
+													<ExtendedTooltip name="ПояснениеВключенногоСервисаРасширеннаяПодсказка" id="399"/>
+													<Events>
+														<Event name="URLProcessing">ПояснениеВключенногоСервисаОбработкаНавигационнойСсылки</Event>
+													</Events>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<LabelDecoration name="НадписьНичегоДелатьНеНужно" id="400">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сейчас ничего делать не нужно</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="НадписьНичегоДелатьНеНужноКонтекстноеМеню" id="401"/>
+					<ExtendedTooltip name="НадписьНичегоДелатьНеНужноРасширеннаяПодсказка" id="402"/>
+				</LabelDecoration>
+				<UsualGroup name="ГруппаОбсуждения" id="409">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа обсуждения</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<VerticalSpacing>Half</VerticalSpacing>
+					<Representation>NormalSeparation</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаОбсужденияРасширеннаяПодсказка" id="410"/>
+					<ChildItems>
+						<LabelDecoration name="ЗаголовокОбсуждения" id="403">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Первое оповещение о результатах сверки придет на вкладку "Обсуждения"</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ЗаголовокОбсужденияКонтекстноеМеню" id="404"/>
+							<ExtendedTooltip name="ЗаголовокОбсужденияРасширеннаяПодсказка" id="405"/>
+						</LabelDecoration>
+						<LabelDecoration name="ПоясненияОбсуждения" id="406">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Тестовое сообщение уже отправлено.
+Далее оповещения будут приходить при обнаружении новых расхождений
+</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ПоясненияОбсужденияКонтекстноеМеню" id="407"/>
+							<ExtendedTooltip name="ПоясненияОбсужденияРасширеннаяПодсказка" id="408"/>
+						</LabelDecoration>
+						<LabelDecoration name="ДекорацияНастроитьОповещения" id="323">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настроить оповещения</v8:content>
+								</v8:item>
+							</Title>
+							<Hyperlink>true</Hyperlink>
+							<ContextMenu name="ДекорацияНастроитьОповещенияКонтекстноеМеню" id="324"/>
+							<ExtendedTooltip name="ДекорацияНастроитьОповещенияРасширеннаяПодсказка" id="325"/>
+							<Events>
+								<Event name="Click">ДекорацияНастроитьОповещенияНажатие</Event>
+							</Events>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаОтчет" id="411">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа отчет</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<VerticalSpacing>Half</VerticalSpacing>
+					<Representation>NormalSeparation</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаОтчетРасширеннаяПодсказка" id="412"/>
+					<ChildItems>
+						<LabelDecoration name="ЗаголовокОтчет" id="419">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Результаты сверки можно будет посмотреть в отчете "Сверка документов с контрагентами"</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ЗаголовокОтчетКонтекстноеМеню" id="420"/>
+							<ExtendedTooltip name="ЗаголовокОтчетРасширеннаяПодсказка" id="421"/>
+						</LabelDecoration>
+						<LabelDecoration name="ПоясненияОтчет" id="413">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>(Отчеты - Анализ учета - Сверка документов с контрагентами)
+</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ПоясненияОтчетКонтекстноеМеню" id="414"/>
+							<ExtendedTooltip name="ПоясненияОтчетРасширеннаяПодсказка" id="415"/>
+						</LabelDecoration>
+						<LabelDecoration name="ДекорацияОткрытьОтчет" id="416">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Открыть отчет</v8:content>
+								</v8:item>
+							</Title>
+							<Hyperlink>true</Hyperlink>
+							<ContextMenu name="ДекорацияОткрытьОтчетКонтекстноеМеню" id="417"/>
+							<ExtendedTooltip name="ДекорацияОткрытьОтчетРасширеннаяПодсказка" id="418"/>
+							<Events>
+								<Event name="Click">ДекорацияОткрытьОтчетНажатие</Event>
+							</Events>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ИнструкцияПоОтправкеЗаявлений" id="467">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Инструкция по отправке заявлений</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ИнструкцияПоОтправкеЗаявленийРасширеннаяПодсказка" id="468"/>
+					<ChildItems>
+						<LabelDecoration name="ЗаголовокИнструкция" id="469">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>После отправки заявлений ничего делать не нужно</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ЗаголовокИнструкцияКонтекстноеМеню" id="470"/>
+							<ExtendedTooltip name="ЗаголовокИнструкцияРасширеннаяПодсказка" id="471"/>
+						</LabelDecoration>
+						<LabelDecoration name="ПоясненияИнструкция" id="472">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Документы начнут сверяться после обработки заявлений 
+Оповещение о первых результатах сверки придет на вкладку "Обсуждения"
+Если после отправки заявления прошло более 2 рабочих дней - напишите нам на sverka@1c.ru
+</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ПоясненияИнструкцияКонтекстноеМеню" id="473"/>
+							<ExtendedTooltip name="ПоясненияИнструкцияРасширеннаяПодсказка" id="474"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="НастройкаОбсужденийДоступна" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройка обсуждений доступна</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СервисПодключен" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сервис подключен</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьНесколькоОрганизаций" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать несколько организаций</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЭтоЮрЛицо" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Это юр лицо</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЭтоПолныйИнтерфейс" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Это полный интерфейс</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="АдресХранилища" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адрес хранилища</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="УспешнаяРегистрацияОрганизаций" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Успешная регистрация организаций</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОбсужденияПодключены" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обсуждения подключены</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОповещенияСверкиВключены" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Оповещения сверки включены</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЕстьПервыеРезультатыСверки" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Есть первые результаты сверки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДатаСледующегоОбмена" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата следующего обмена</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДоступенИнтерфейс85" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Доступен интерфейс85</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВыбранныеОрганизации" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выбранные организации</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription"/>
+		</Attribute>
+		<Attribute name="ИнтернетПоддержкаПодключена" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Интернет поддержка подключена</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="КоличествоОрганизацийДляПовторногоПодключения" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество организаций для повторного подключения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЕстьОжиданиеОбработкиЗаявления" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Есть ожидание обработки заявления</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЭтоПолноправныйПользователь" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Это полноправный пользователь</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ВключитьСервис" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Включить сервис</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Включить сервис</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВключитьСервис</Action>
+		</Command>
+	</Commands>
+</Form>
